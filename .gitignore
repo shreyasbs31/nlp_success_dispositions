@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local/generated NLP outputs
+nlp_debug_output.json
+*.decision.json
+eval_report.json
+bench.json

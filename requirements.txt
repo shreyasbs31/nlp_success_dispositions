@@ -1,0 +1,4 @@
+# Phase 2 — preprocessing only. Deliberately minimal dependencies.
+# No ML, no embeddings, no transformers. Deterministic semantic normalisation.
+
+pytest>=8.0.0       # test runner
